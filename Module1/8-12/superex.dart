@@ -1,0 +1,20 @@
+class MyColor
+{
+    var color = "black";
+}
+class Mycolor2 extends MyColor
+{
+  var color = "white";
+
+  display()
+  {
+    print(color);
+    print(super.color);
+  }
+
+}
+void main()
+{
+  Mycolor2 m = Mycolor2();
+  m.display();
+}
